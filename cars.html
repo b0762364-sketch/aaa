@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>السيارات — AUTO STUDIO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="blueprint-bg"></div>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18" stroke="#FF6A1F" stroke-width="2"/>
+        <path d="M20 8 L20 14 M20 26 L20 32 M8 20 L14 20 M26 20 L32 20" stroke="#FF6A1F" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 20 L27 13" stroke="#E4E6EA" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#E4E6EA"/>
+      </svg>
+      <span>AUTO STUDIO<small>غرفة عرض السيارات</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="القائمة"><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="cars.html">السيارات</a>
+      <a href="cart.html">السلة</a>
+      <a href="admin.html">لوحة التحكم</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn" aria-label="السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <div class="breadcrumb">الرئيسية <span>/</span> السيارات</div>
+    <h1 class="section-title" style="margin-bottom:6px;">غرفة عرض السيارات</h1>
+    <p class="section-sub" style="margin-bottom:0;">اختر الماركة، ثم دقّق البحث بالفئة والسعر لتصل لسيارتك المثالية.</p>
+  </div>
+</div>
+
+<section class="catalog">
+  <div class="container">
+
+    <!-- أزرار اختيار الماركة (نوع العربيات) -->
+    <div class="type-tabs" id="brandTabs">
+      <button class="type-tab active" data-brand="الكل">كل الماركات</button>
+      <button class="type-tab" data-brand="مرسيدس">مرسيدس</button>
+      <button class="type-tab" data-brand="تويوتا">تويوتا</button>
+      <button class="type-tab" data-brand="بي إم دبليو">بي إم دبليو</button>
+      <button class="type-tab" data-brand="كيا">كيا</button>
+      <button class="type-tab" data-brand="هيونداي">هيونداي</button>
+      <button class="type-tab" data-brand="نيسان">نيسان</button>
+    </div>
+
+    <div class="catalog-layout">
+      <!-- الفلاتر الجانبية -->
+      <aside class="filters">
+        <h4>الفلاتر <button class="btn btn-ghost btn-sm" id="resetFilters" style="padding:6px 14px;">مسح</button></h4>
+
+        <div class="filter-block">
+          <div class="filter-block-title">نطاق السعر</div>
+          <div class="range-row"><span>حتى</span><b id="priceVal">10,000,000 جنيه</b></div>
+          <input type="range" id="priceRange" min="600000" max="10000000" step="50000" value="10000000">
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-block-title">فئة السيارة</div>
+          <div class="chip-list" id="typeChips">
+            <button class="chip active" data-type="الكل">الكل</button>
+            <button class="chip" data-type="سيدان">سيدان</button>
+            <button class="chip" data-type="SUV">SUV</button>
+            <button class="chip" data-type="هاتشباك">هاتشباك</button>
+            <button class="chip" data-type="رياضية">رياضية</button>
+            <button class="chip" data-type="بيك أب">بيك أب</button>
+          </div>
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-block-title">نوع الوقود</div>
+          <label class="radio-row"><input type="radio" name="fuel" value="الكل" checked> الكل</label>
+          <label class="radio-row"><input type="radio" name="fuel" value="بنزين"> بنزين</label>
+          <label class="radio-row"><input type="radio" name="fuel" value="بنزين هجين"> بنزين هجين</label>
+          <label class="radio-row"><input type="radio" name="fuel" value="ديزل"> ديزل</label>
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-block-title">الحالة</div>
+          <label class="radio-row"><input type="radio" name="stock" value="الكل" checked> الكل</label>
+          <label class="radio-row"><input type="radio" name="stock" value="in"> متوفرة الآن</label>
+          <label class="radio-row"><input type="radio" name="stock" value="low"> كمية محدودة</label>
+        </div>
+      </aside>
+
+      <!-- نتائج السيارات -->
+      <div>
+        <div class="catalog-toolbar">
+          <div class="result-count"><b id="resultCount">0</b> سيارة متاحة</div>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">الترتيب الافتراضي</option>
+            <option value="price-asc">السعر: من الأقل للأعلى</option>
+            <option value="price-desc">السعر: من الأعلى للأقل</option>
+            <option value="power-desc">الأقوى أداءً</option>
+            <option value="year-desc">الأحدث موديلًا</option>
+          </select>
+        </div>
+
+        <div class="car-grid" id="carGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== نافذة تفاصيل السيارة ===================== -->
+<div class="modal-overlay" id="carModal">
+  <div class="modal">
+    <button class="modal-close" id="closeModal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="modal-grid" id="modalContent"><!-- تُملأ عبر JS --></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© <span data-year></span> AUTO STUDIO — جميع الحقوق محفوظة</span>
+      <span>صُنع بـ HTML · CSS · JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+<script src="cars.js"></script>
+</body>
+</html>

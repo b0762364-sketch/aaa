@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUTO STUDIO — غرفة عرض السيارات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="blueprint-bg"></div>
+
+<!-- ===================== شريط التنقل ===================== -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18" stroke="#FF6A1F" stroke-width="2"/>
+        <path d="M20 8 L20 14 M20 26 L20 32 M8 20 L14 20 M26 20 L32 20" stroke="#FF6A1F" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 20 L27 13" stroke="#E4E6EA" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#E4E6EA"/>
+      </svg>
+      <span>AUTO STUDIO<small>غرفة عرض السيارات</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="القائمة"><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="cars.html">السيارات</a>
+      <a href="cart.html">السلة</a>
+      <a href="admin.html">لوحة التحكم</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn" aria-label="السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== القسم البطولي ===================== -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">غرفة عرض رقمية · تجربة شراء متكاملة</div>
+      <h1>سيارتك القادمة<br>تبدأ <em>من هنا</em></h1>
+      <p class="hero-desc">تصفّح أكثر من عشرين موديل من أشهر الماركات العالمية، قارن المواصفات والأسعار، وأضف اختيارك إلى السلة — كل ذلك في تجربة تشبه غرفة عرض حقيقية.</p>
+      <div class="hero-actions">
+        <a href="cars.html" class="btn btn-ignition">
+          تصفّح السيارات
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </a>
+        <a href="#features" class="btn btn-ghost">لماذا AUTO STUDIO؟</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>+20</b><span>موديل متاح</span></div>
+        <div class="hero-stat"><b>6</b><span>ماركات عالمية</span></div>
+        <div class="hero-stat"><b>24/7</b><span>دعم الطلبات</span></div>
+      </div>
+    </div>
+
+    <div class="gauge-wrap">
+      <div class="gauge">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF6A1F"/>
+              <stop offset="100%" stop-color="#FF8A4C"/>
+            </linearGradient>
+          </defs>
+          <circle class="gauge-track" cx="100" cy="100" r="86" stroke-dasharray="405 540"/>
+          <circle class="gauge-fill" cx="100" cy="100" r="86" stroke-dasharray="300 540"/>
+        </svg>
+        <div class="gauge-needle">
+          <svg viewBox="0 0 200 200" style="position:absolute;inset:0;">
+            <line x1="100" y1="100" x2="100" y2="34" stroke="#E4E6EA" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="100" cy="100" r="6" fill="#E4E6EA"/>
+          </svg>
+        </div>
+        <div class="gauge-center">
+          <b>240</b>
+          <span>كم / س · أقصى سرعة تقديرية</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brand-strip">
+  <div class="container">
+    <div class="track">
+      <span>MERCEDES-BENZ</span><span>TOYOTA</span><span>BMW</span><span>KIA</span><span>HYUNDAI</span><span>NISSAN</span>
+      <span>MERCEDES-BENZ</span><span>TOYOTA</span><span>BMW</span><span>KIA</span><span>HYUNDAI</span><span>NISSAN</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== الميزات ===================== -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="eyebrow">لماذا نحن</div>
+    <h2 class="section-title">تجربة تسوّق مصمَّمة كلوحة قيادة</h2>
+    <p class="section-sub">كل التفاصيل التي تحتاجها لاتخاذ قرار الشراء، مرتّبة بوضوح ومباشرة — بلا تعقيد وبلا انتظار.</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+        <h3>فلترة دقيقة</h3>
+        <p>اختر الماركة والفئة ونطاق السعر لتصل إلى السيارة المناسبة خلال ثوانٍ، دون تصفّح عشوائي.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>بطاقة مواصفات كاملة</h3>
+        <p>اضغط على أي سيارة لتفتح لوحة مواصفات كاملة: المحرك، القوة، السرعة، والمزايا التفصيلية.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+        <h3>سلة طلب مرنة</h3>
+        <p>أضف أكثر من سيارة، عدّل الكميات، وتابع الإجمالي لحظيًا قبل إرسال طلب الحجز.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>بيانات موثوقة</h3>
+        <p>كل الأسعار والمواصفات مُدارة من لوحة تحكم داخلية تُحدَّث فور تغيّر المخزون.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <h3>تصميم متجاوب</h3>
+        <p>واجهة مبنية لتعمل بسلاسة على الموبايل والتابلت وشاشات سطح المكتب دون فقد أي تفصيلة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h3>حالة مخزون واضحة</h3>
+        <p>تعرف فورًا إن كانت السيارة متوفرة أو بكمية محدودة قبل إتمام أي طلب.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== خطوات الشراء ===================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="eyebrow">رحلة الشراء</div>
+    <h2 class="section-title">من التصفح إلى الحجز في 4 خطوات</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">01</span>
+        <h4>تصفّح السيارات</h4>
+        <p>ادخل صفحة السيارات وفلتر حسب الماركة أو الفئة أو الميزانية.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <h4>افتح بطاقة التفاصيل</h4>
+        <p>اضغط على أي سيارة لعرض كامل مواصفاتها ومزاياها الفنية.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <h4>أضِف إلى السلة</h4>
+        <p>حدّد الكمية وأضف السيارة إلى سلتك، ويمكنك إضافة أكثر من سيارة.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">04</span>
+        <h4>أكمل الطلب</h4>
+        <p>راجع الإجمالي، أدخل بياناتك، وأرسل طلب الحجز مباشرة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== دعوة ختامية ===================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h3>جاهز لاختيار سيارتك؟</h3>
+        <p>أكثر من عشرين موديل بانتظارك الآن في غرفة العرض.</p>
+      </div>
+      <a href="cars.html" class="btn btn-ignition">ابدأ التصفح الآن</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== الفوتر ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:16px;">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="18" stroke="#FF6A1F" stroke-width="2"/>
+            <path d="M20 8 L20 14 M20 26 L20 32 M8 20 L14 20 M26 20 L32 20" stroke="#FF6A1F" stroke-width="2" stroke-linecap="round"/>
+            <path d="M20 20 L27 13" stroke="#E4E6EA" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="3" fill="#E4E6EA"/>
+          </svg>
+          <span>AUTO STUDIO</span>
+        </div>
+        <p>غرفة عرض رقمية للسيارات الجديدة، مبنية لتمنحك كل المعلومات التي تحتاجها لاتخاذ قرار شراء واثق.</p>
+      </div>
+      <div>
+        <h5>الصفحات</h5>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="cars.html">السيارات</a></li>
+          <li><a href="cart.html">السلة</a></li>
+          <li><a href="admin.html">لوحة التحكم</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>الماركات</h5>
+        <ul>
+          <li><a href="cars.html?brand=مرسيدس">مرسيدس</a></li>
+          <li><a href="cars.html?brand=تويوتا">تويوتا</a></li>
+          <li><a href="cars.html?brand=بي إم دبليو">بي إم دبليو</a></li>
+          <li><a href="cars.html?brand=كيا">كيا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>تواصل</h5>
+        <ul>
+          <li><a href="tel:+201000000000">01000000000</a></li>
+          <li><a href="mailto:info@autostudio.com">info@autostudio.com</a></li>
+          <li><a href="#">القاهرة، مصر</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> AUTO STUDIO — جميع الحقوق محفوظة</span>
+      <span>صُنع بـ HTML · CSS · JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
